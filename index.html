@@ -2,25 +2,27 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width initial-scale=1"/>
-        <title>Jamie Taalai </title>
-        <link rel="shortcut icon" type="img/jpg" href="/coding3.jpg">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Jamie Taalaibekova: full-stack and integration engineer seeking Software Engineer II roles. Builds C#/.NET and Azure systems for healthcare billing and logistics.">
+        <title>Jamie Taalaibekova | Software Engineer (Full-Stack &amp; Integration)</title>
+        <link rel="shortcut icon" type="image/jpeg" href="/coding3.jpg">
         <link rel="stylesheet" type="text/css" href="port_upgrade.css">
     </head>
 
     <body class="Background">
 
         <!-- NAVBAR -->
-       <!-- NAVBAR -->
         <div class="Navbar">
             <a class="active" href="#Home">Home</a>
             <a href="#Slideshow">Slideshow</a>
             <a href="#About">About</a>
+            <a href="#Experience">Experience</a>
+            <a href="#Projects">Projects</a>
             <a href="#GitHub">GitHub</a>
-            <a href="/ JamieTaalaibekovaResume.pdf" target="_blank">Resume</a>
+            <a href="#Beyond">Beyond Code</a>
+            <a href="/JamieTaalaibekovaResume.pdf" target="_blank">Resume</a>
             <a onclick="openForm()" ondblclick="closeForm()" class="contact">Contact</a>
         </div>
-
 
         <br><br>
 
@@ -37,15 +39,16 @@
             <h1 class="white-text">Jamie's Portfolio</h1>
             <strong>
                 <p class="center">
-                        Welcome! I'm Jamie, a full stack developer and analyst. I grew up in Central Asia, Russia, South East Asia and US, 
-                    <br>studied in California, spent years at a Fortune 500 company before switching from finance to tech. I speak 4 languages 
-                    <br>and think in systems. My mission? To build solutions that push capitalism toward something more humane, sustainable, substantial 
-                    <br>and global in its benefit. I love reading and writing sci-fi to explore the futures we could build.
+                    Welcome! I'm Jamie, a full-stack and integration engineer seeking Software Engineer II roles. I build C#/.NET and Azure systems
+                    <br>for healthcare billing and logistics, and I own them from requirements to production. I grew up in Central Asia, Russia, Southeast Asia and the US,
+                    <br>studied in California, and worked in finance and logistics at a Fortune 500 company before switching to software. I speak four languages and think in systems.
+                    <br>My mission is to build solutions that push capitalism toward something more humane, sustainable and global in its benefit.
+                    <br>I love reading and writing sci-fi to explore the futures we could build.
                     <br>
                     <br>
                     I am glad you stopped by!
-                <br>
-                <br>
+                    <br>
+                    <br>
                     <q>The computer programmer is a creator of universes...</q>
                     <br> <small>-Joseph Weizenbaum</small>
                     <br><br><br>
@@ -57,14 +60,13 @@
         <div id="Slideshow">
             <div id="Slideshow_Background">
                 <div id="Slideshow_Container">
-                    <!-- Slides updated -->
                     <div class="mySlides fade">
                         <img class="Slideshow_Images" src="/jamie.jpeg" alt="Picture of myself">
-                        <div class="text">Available for data-driven, AI-powered projects</div>
+                        <div class="text">Seeking Software Engineer II roles in healthcare, logistics and fintech</div>
                     </div>
                     <div class="mySlides fade">
-                        <img class="Slideshow_Images" src="/HTML_CSS_and_JavaScript.jpeg" alt="HTML, CSS, and JS logos"> 
-                        <div class="text">Full-stack developer: HTML, CSS, JavaScript</div>
+                        <img class="Slideshow_Images" src="/HTML_CSS_and_JavaScript.jpeg" alt="HTML, CSS, and JS logos">
+                        <div class="text">Full-stack development: HTML, CSS, JavaScript</div>
                     </div>
                     <div class="mySlides fade">
                         <img class="Slideshow_Images" src="/Python.png" alt="Python logo">
@@ -72,15 +74,15 @@
                     </div>
                     <div class="mySlides fade">
                         <img class="Slideshow_Images" src="/C_Sharp_and_Dot_NET.png" alt="C# logo">
-                        <div class="text">C#, .NET Framework, ASP.NET, MVC</div>
+                        <div class="text">C# and .NET on Azure Functions for production integrations</div>
                     </div>
                     <div class="mySlides fade">
-                        <img class="Slideshow_Images" src="/SQL_and_Database.jpg" alt="SQL logo"> 
-                        <div class="text">Data wrangling, SQL, and backend workflows</div>
+                        <img class="Slideshow_Images" src="/SQL_and_Database.jpg" alt="SQL logo">
+                        <div class="text">SQL Server, data pipelines, and backend workflows</div>
                     </div>
                     <div class="mySlides fade">
-                        <img class="Slideshow_Images" src="/coding3.jpg" alt="pic">
-                        <div class="text"><a class="white-text contact" onclick="openForm()">Let’s connect!</a></div> 
+                        <img class="Slideshow_Images" src="/coding3.jpg" alt="Code on a screen">
+                        <div class="text"><a class="white-text contact" onclick="openForm()">Let's connect!</a></div>
                     </div>
                     <a class="Previous" onclick="plusSlides(-1)">&#10094;</a>
                     <a class="Next" onclick="plusSlides(1)">&#10095;</a>
@@ -89,10 +91,10 @@
                 <div style="text-align: center">
                     <span class="dot" onclick="currentSlide(1)"></span>
                     <span class="dot" onclick="currentSlide(2)"></span>
-                    <span class="dot" onclick="currentSlide(3)"></span> 
-                    <span class="dot" onclick="currentSlide(4)"></span> 
-                    <span class="dot" onclick="currentSlide(5)"></span> 
-                    <span class="dot" onclick="currentSlide(6)"></span> 
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                    <span class="dot" onclick="currentSlide(4)"></span>
+                    <span class="dot" onclick="currentSlide(5)"></span>
+                    <span class="dot" onclick="currentSlide(6)"></span>
                 </div>
             </div>
         </div>
@@ -100,15 +102,62 @@
         <!-- About section -->
         <div class="Row" id="About">
             <div class="Column_1">
-                <img src="coding2.jpg" alt="linkedin of code">
+                <img src="coding2.jpg" alt="Code on a screen">
             </div>
             <div class="Column_2">
-                <h2><centered> About </centered></h2>
-                <p>I bring a hybrid background in investment, accounting, finance, logistics, with an experience building full-stack apps, AI-powered tools, and automation workflows using Python, SQL, Streamlit, and APIs. 
-                <br>My interest in Python's role in finance led me to become a software engineer. After earning a Full Stack Engineering certification and interning as a developer, I’ve focused on combining my financial domain knowledge with tech. 
-                <br>I'm naturally curious, analytical, passionate about solving problems and delivering actionable insights that help people make better decisions. 
-                <!-- <br>Graduate of <a href="https://www.learncodinganywhere.com" target="_blank">The Tech Academy</a>. -->
+                <h2>About</h2>
+                <p>I'm a full-stack and integration engineer with more than two years of experience building backend services, data pipelines and enterprise integrations in C#/.NET and Azure. At ROMTech, I owned two production integrations, Brightree for healthcare billing and AIT for logistics, from requirements through design, testing, deployment and production support, including the retry, recovery and monitoring work that keeps them reliable.
+                <br>Before software, I worked in finance, accounting and logistics at Costco and in investment analysis, so I tend to ask what business rule sits behind the code. I'm looking for Software Engineer II roles where I can keep owning services in production, in systems where accuracy matters, such as billing, insurance and delivery.
                 </p>
+                <p><strong>Core skills:</strong> C#, .NET, SQL Server, Entity Framework Core, Azure Functions, Azure Data Factory, Azure DevOps, REST and SOAP APIs, webhooks, queue-based processing, Python, JavaScript.</p>
+            </div>
+        </div>
+
+        <!-- Experience section -->
+        <div class="Row" id="Experience">
+            <div class="Column_2">
+                <h1>Experience</h1>
+
+                <p><strong>ROMTech | Full-Stack Developer (Contract) | Oct 2025 - Dec 2026</strong></p>
+                <ul>
+                    <li><p><strong>Brightree (healthcare billing):</strong> Owned end-to-end development and production support of a two-way C#/.NET integration between ROMTech's order-management system and Brightree, using Azure Functions, SOAP APIs and SQL Server.</p></li>
+                    <li><p>Designed data mappings, synchronization workflows and business logic across patient, order, insurance, document and WIP lifecycles, including date-driven insurance selection that fits Brightree's one-policy-per-level limit.</p></li>
+                    <li><p>Cut synchronization delays from about half a day to 30-60 minutes by optimizing data selection, update prioritization and batched API requests, and ran daily reconciliation between Brightree and the central database to catch out-of-sync records.</p></li>
+                    <li><p><strong>AIT (logistics):</strong> Led development and production support of a two-way logistics integration with AIT, a third-party logistics company, with outbound order and cancellation payloads and inbound webhook processing.</p></li>
+                    <li><p>Reconciled changing AIT tracking identifiers with ROMTech records, tracked order events in sequence, and added attempt tracking, retry and recovery workflows, and an automatic retry after repeated failures that surfaces persistent errors for human resolution.</p></li>
+                    <li><p><strong>Additional support:</strong> Troubleshot Insightly failures, contributed to the ServiceNow-to-Creatio data migration, and maintained Azure Data Factory synchronization pipelines.</p></li>
+                </ul>
+
+                <p><strong>Prosper IT Consulting | Software Developer Intern | Jan 2024 - Jan 2025</strong></p>
+                <ul>
+                    <li><p>Developed a full-stack Django application for budget and expense management, incorporating web scraping.</p></li>
+                </ul>
+
+                <p><strong>Costco Wholesale | Finance, Accounting &amp; Logistics | Jan 2021 - Mar 2025</strong></p>
+                <ul>
+                    <li><p>Automated reporting across 12 U.S. logistics locations using SQL, Excel, Power BI and OneStream, reducing manual reporting by 20-25%, and supported financial close and SOX controls.</p></li>
+                </ul>
+
+                <p class="center"><a href="/JamieTaalaibekovaResume.pdf" target="_blank">Read my full resume (PDF)</a></p>
+            </div>
+            <div class="Column_1">
+                <img src="coding3.jpg" alt="Code on a screen">
+            </div>
+        </div>
+
+        <!-- Projects section -->
+        <div class="Row" id="Projects">
+            <div class="Column_1">
+                <img src="coding2.jpg" alt="Code on a screen">
+            </div>
+            <div class="Column_2">
+                <h1>Projects</h1>
+
+                <p><strong>SBA Size &amp; Affiliation Decision API (in development, 2026)</strong></p>
+                <p>A B2B API that translates SBA size and affiliation regulations into explainable eligibility decisions. It returns the calculation and rule citations with every answer, shows results with and without affiliates when the facts are unclear, and returns an explicit "indeterminate" outcome that lists the missing information, so businesses can avoid size appeals instead of relying on a guess.</p>
+
+                <p><strong>Investment Valuation Platform (2025)</strong></p>
+                <p>A Streamlit app that pulls SEC and FRED data, applies ARIMA forecasting, chooses among DCF, Gordon Growth and a custom valuation model, and adds NLP-based sentiment analysis to flag bias and noise in inputs.</p>
             </div>
         </div>
 
@@ -117,14 +166,27 @@
             <div class="Column_2">
                 <h1>GitHub</h1>
                 <p>
-                    Explore my projects. My current project is an intelligent equity valuation models using ARIMA forecasting, macroeconomic analysis, and NLP-powered behavioral diagnostics.
-                    <br>It parses, integrates NLP, dynamically selects valuation models based live-data and multi-dimensional inputs. I am currently observing its performance, ask me about it!
-                    <br>
-                    <p class="center"><a href="https://github.com/jamzt" target="_blank">Visit My GitHub</a></p>
+                    Explore my code and projects. My current focus is a size and affiliation decision API for SBA small-business rules, and my earlier work includes an equity valuation platform that combines ARIMA forecasting, macroeconomic data and NLP-based behavioral diagnostics.
+                    <br>Ask me about either one.
                 </p>
+                <p class="center"><a href="https://github.com/jamzt" target="_blank">Visit My GitHub</a></p>
             </div>
             <div class="Column_1">
                 <a href="https://github.com/jamzt" target="_blank"><img src="./GitHub.png" alt="GitHub Logo"></a>
+            </div>
+        </div>
+
+        <!-- Beyond code section -->
+        <div class="Row" id="Beyond">
+            <div class="Column_1">
+                <img src="jamie.jpeg" alt="Picture of myself">
+            </div>
+            <div class="Column_2">
+                <h1>Beyond Code</h1>
+                <p>Outside work I read and watch sci-fi, and I write it too: short speculative stories and essays about systems, consciousness and the futures we could build.</p>
+                <p>I read philosophy (Camus is a favorite) and like thinking about how systems behave, whether they are software, economies or people.</p>
+                <p>I do yoga, bake, sketch and hike around the Pacific Northwest. I speak English, Russian and Kyrgyz, and I'm learning German.</p>
+                <p>At home: Trinity, a black kitten with green eyes, and Neo, who will always be part of our home.</p>
             </div>
         </div>
 
@@ -135,13 +197,13 @@
                 <form action="https://formspree.io/jamietaalai@gmail.com" method="POST" class="form-container">
                     <h1>Contact</h1>
                     <label for="name"><b>Name</b></label>
-                        <input type="text" placeholder="Your name" name="name" required>
+                        <input type="text" placeholder="Your name" name="name" id="name" required>
                     <label for="phone"><b>Phone</b></label>
-                        <input type="text" placeholder="Your phone number" name="phone">
-                    <label for="email"><b>Email</b></label>	
-                        <input type="text" placeholder="Your email" name="email" required>
+                        <input type="text" placeholder="Your phone number" name="phone" id="phone">
+                    <label for="email"><b>Email</b></label>
+                        <input type="text" placeholder="Your email" name="email" id="email" required>
                     <label for="message"><b>Message</b></label>
-                        <input type="text" placeholder="Type your message" name="message">
+                        <input type="text" placeholder="Type your message" name="message" id="message">
 
                     <button type="submit" class="btn">SUBMIT</button>
                     <button type="button" class="btn cancel" onclick="closeForm()">CLOSE</button>
@@ -153,7 +215,7 @@
 
         <!-- Footer -->
         <footer>
-            <p class="center">&copy <a href="https://linkedin.com/in/jamietaalai" target="_blank">Jamie Taalai</a></p>
+            <p class="center">&copy; 2026 <a href="https://linkedin.com/in/jamietaalai" target="_blank">Jamie Taalaibekova</a></p>
         </footer>
 
         <script src="port_upgrade.js" defer></script>

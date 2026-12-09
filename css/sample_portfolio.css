@@ -527,3 +527,78 @@ button:hover, .form-container .btn:hover {
     }
 }
 /***** End of Media Query Section *****/
+
+
+/***** Portfolio update additions: paste at the very end of port_upgrade.css *****/
+
+/* Text-heavy rows (About, Experience, Projects, Beyond Code): columns grow with
+   their content and stay the same height, instead of the fixed 450px/550px. */
+#About, #Experience, #Projects, #Beyond {
+    display: flex;
+}
+
+#About:after, #Experience:after, #Projects:after, #Beyond:after {
+    display: none; /* the clearfix is not needed once the rows are flex containers */
+}
+
+#About .Column_1, #About .Column_2,
+#Experience .Column_1, #Experience .Column_2,
+#Projects .Column_1, #Projects .Column_2,
+#Beyond .Column_1, #Beyond .Column_2 {
+    float: none;
+    height: auto;
+    min-height: 450px;
+}
+
+#About .Column_1, #Experience .Column_1, #Projects .Column_1, #Beyond .Column_1 {
+    display: flex; /* keeps the image centred in its column */
+}
+
+@media screen and (min-width: 1725px) {
+    #About .Column_1, #About .Column_2,
+    #Experience .Column_1, #Experience .Column_2,
+    #Projects .Column_1, #Projects .Column_2,
+    #Beyond .Column_1, #Beyond .Column_2 {
+        min-height: 550px;
+    }
+}
+
+/* Lists inside the columns: remove extra bullet indent so the text lines up */
+.Column_2 ul {
+    padding-left: 3vw;
+}
+
+.Column_2 li p {
+    padding-left: 0;
+}
+
+/* Readability: light text on the dark grey columns (optional, delete this
+   block if you prefer the original colours) */
+.Column_2, .Column_2 h1, .Column_2 h2 {
+    color: #fff;
+}
+
+.Column_2 a {
+    color: #9ecbff;
+}
+
+/* Phones and small tablets: stack the columns */
+@media screen and (max-width: 800px) {
+    #About, #Experience, #Projects, #Beyond {
+        flex-direction: column;
+    }
+
+    #About .Column_1, #About .Column_2,
+    #Experience .Column_1, #Experience .Column_2,
+    #Projects .Column_1, #Projects .Column_2,
+    #Beyond .Column_1, #Beyond .Column_2 {
+        width: 100%;
+        min-height: 0;
+    }
+}
+
+/* Matrix video: darken and tint it slightly so it is easier on the eyes.
+   Lower the brightness number to darken more, raise it to lighten. */
+#Typing, #Typing_Video {
+    filter: brightness(0.55) contrast(1.05) saturate(0.9);
+}
