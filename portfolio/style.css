@@ -1,0 +1,298 @@
+
+/* =================================
+   BASE
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #faf9f6;
+    color: #292923;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.container {
+    width: min(850px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.content-section {
+    padding: 90px 0;
+    border-bottom: 1px solid #e6e4de;
+}
+
+/* =================================
+   HEADINGS
+================================= */
+
+.section-heading {
+    margin-bottom: 42px;
+}
+
+.eyebrow {
+    color: #858276;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 46px);
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+h3 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 400;
+    margin: 12px 0 2px;
+}
+
+h4 {
+    font-size: 14px;
+    font-weight: 650;
+    margin: 30px 0 10px;
+}
+
+/* =================================
+   ABOUT
+================================= */
+
+.about-content {
+    max-width: 760px;
+}
+
+.about-content p {
+    margin: 0 0 20px;
+    color: #55544d;
+}
+
+.skills {
+    margin-top: 42px;
+    padding: 24px 28px;
+    background: #f0efe9;
+    border-radius: 4px;
+}
+
+.skills p:last-child {
+    margin-bottom: 0;
+    color: #55544d;
+    font-size: 14px;
+}
+
+/* =================================
+   EXPERIENCE
+================================= */
+
+.experience-item {
+    padding: 32px 0 42px;
+    border-top: 1px solid #e6e4de;
+}
+
+.experience-meta,
+.project-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #858276;
+    font-size: 11px;
+    font-weight: 650;
+    letter-spacing: 1.2px;
+}
+
+.role {
+    color: #77756c;
+    font-size: 14px;
+    margin: 0 0 22px;
+}
+
+.experience-item ul,
+.experience-details ul {
+    padding-left: 20px;
+    color: #55544d;
+}
+
+.experience-item li,
+.experience-details li {
+    padding-left: 5px;
+    margin-bottom: 10px;
+}
+
+/* =================================
+   PROJECTS
+================================= */
+
+.project-item {
+    border-top: 1px solid #e6e4de;
+    padding: 30px 0;
+}
+
+.project-item h3 {
+    margin: 20px 0 12px;
+}
+
+.project-item p {
+    color: #55544d;
+    max-width: 760px;
+}
+
+/* =================================
+   LINKS
+================================= */
+
+a {
+    color: #716b53;
+    text-decoration: none;
+    border-bottom: 1px solid #aaa48f;
+    padding-bottom: 3px;
+}
+
+a:hover {
+    color: #292923;
+    border-color: #292923;
+}
+
+.section-link {
+    margin-top: 35px;
+}
+
+/* =================================
+   CONTACT
+================================= */
+
+.contact-section .section-heading > p:last-child {
+    color: #77756c;
+    max-width: 550px;
+    margin-top: 16px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 580px;
+    gap: 10px;
+}
+
+.contact-form label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dedcd4;
+    border-radius: 3px;
+    background: #fffefa;
+    color: #292923;
+    font: inherit;
+    font-size: 14px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 1px solid #89836e;
+    border-color: #89836e;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.button-primary {
+    align-self: flex-start;
+    margin-top: 15px;
+    padding: 13px 25px;
+    background: #35352e;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.button-primary:hover {
+    background: #55544d;
+}
+
+.contact-email {
+    margin-top: 30px;
+    color: #77756c;
+    font-size: 14px;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.site-footer {
+    padding: 28px 0;
+    background: #f0efe9;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    color: #77756c;
+    font-size: 12px;
+}
+
+.footer-inner div {
+    display: flex;
+    gap: 22px;
+}
+
+.footer-inner a {
+    color: #55544d;
+    border: none;
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 600px) {
+    .container {
+        width: calc(100% - 36px);
+    }
+
+    .content-section {
+        padding: 60px 0;
+    }
+
+    .experience-meta,
+    .project-meta {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    h2 {
+        font-size: 34px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
