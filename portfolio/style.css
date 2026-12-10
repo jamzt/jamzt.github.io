@@ -362,3 +362,11 @@ a:hover {
         justify-self: start;
     }
 }
+.hero-title {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.025em;
+    text-transform: none;
+}
