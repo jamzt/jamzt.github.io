@@ -296,3 +296,69 @@ a:hover {
         align-items: flex-start;
     }
 }
+
+/* ===== Refined portrait hero ===== */
+
+.hero {
+    min-height: 410px;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 65px;
+    align-items: center;
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 4.5vw, 58px);
+    line-height: 1.12;
+}
+
+.hero-image {
+    width: 100%;
+    max-width: 280px;
+    height: 330px;
+    justify-self: end;
+    overflow: hidden;
+    background: #e8ebe8;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+}
+
+/* Tablet */
+@media (max-width: 760px) {
+    .hero {
+        grid-template-columns: 1fr 200px;
+        gap: 30px;
+    }
+
+    .hero-image {
+        max-width: 200px;
+        height: 260px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding-top: 40px;
+    }
+
+    .hero-image {
+        width: 190px;
+        height: 230px;
+        max-width: 100%;
+        justify-self: start;
+    }
+}
